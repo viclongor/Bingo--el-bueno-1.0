@@ -1,0 +1,84 @@
+body{
+    font-family: Roboto Mono;
+    margin: 0px;
+}
+a{
+    text-decoration: none;
+    color:  black;
+}
+.container{
+    margin: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.head {
+    display: flex;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 99%;
+}
+.title{
+margin: auto;
+font-size: 35px;
+
+}
+.tuto{
+margin: auto;
+border: solid black 1px;
+box-shadow: 10px 10px 20px 1px;
+font-size: 35px;
+border-radius: 10px;
+}
+.tuto:hover{
+    transition: ease-in-out;
+    font-size: 32px;
+    border: solid black 2px;
+    background-color: rgb(199, 199, 199);
+}
+.separador{
+    border-top: solid black 3px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+.body{
+    display: flex;
+    flex-direction: column;
+    margin-top: 280px;
+    margin-bottom: 280px;
+}
+.boton{
+    border: solid black 1px;
+    box-shadow: 10px 10px 20px 1px;
+    font-size: 35px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+.boton:hover{
+    transition: ease-in-out;
+    font-size: 32px;
+    border: solid black 2px;
+    background-color: rgb(199, 199, 199);
+}
+.footer{
+    background-color: black;
+    margin: 0px;
+    padding: 20px;
+}
+.credits{
+    color: gray;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,142 @@
+body{
+    font-family: Roboto Mono;
+    margin: 0px;
+}
+a{
+    text-decoration: none;
+    color:  black;
+}
+.container{
+    margin: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.head {
+    display: flex;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 99%;
+}
+.title{
+margin: auto;
+font-size: 35px;
+
+}
+.tuto{
+margin: auto;
+border: solid black 1px;
+box-shadow: 10px 10px 20px 1px;
+font-size: 35px;
+border-radius: 10px;
+}
+.tuto:hover{
+    transition: ease-in-out;
+    font-size: 32px;
+    border: solid black 2px;
+    background-color: rgb(199, 199, 199);
+}
+.separador{
+    border-top: solid black 3px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+.body{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.boton{
+    border: solid black 1px;
+    box-shadow: 10px 10px 20px 1px;
+    font-size: 35px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+.boton:hover{
+    transition: ease-in-out;
+    font-size: 32px;
+    border: solid black 2px;
+    background-color: rgb(199, 199, 199);
+}
+.names{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 71%;
+    font-size: 35px;
+}
+.contenedor_juego{
+    display: flex;
+    flex-direction: row;
+}
+.jugador{
+    margin: 15px;
+    padding: 15px;
+}
+.espacio{
+    padding: 100px 200px 100px 200px;
+}
+.ordenador{
+    margin: 15px;
+    padding: 15px;
+}
+.carton{
+    border: solid black 5px;
+    height: 220px;
+    width: 650px;
+}
+.linea{
+    display: flex;
+    flex-direction: row;
+}
+.seccion{
+    border: solid black 5px;
+    font-size: 40px;
+    padding: 7.2px;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+}
+.bolaNumeros{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 70%;
+    justify-content: center;
+}
+.numeros{
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: white;
+    width: 70%;
+}
+.footer{
+    background-color: black;
+    margin: 0px;
+    padding: 20px;
+    
+}
+.credits{
+    color: gray;
+    display: flex;
+    justify-content: center;
+}

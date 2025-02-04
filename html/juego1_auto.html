@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo</title>
+    <link rel="stylesheet" href="../css/juego.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="head">
+            <div class="title"><a href="../index.html">Bingo</a></div>
+            <div class="tuto"><a href="html/tutorial.html">¿Como jugar?</a></div>
+        </div>
+        <div class="separador"></div>
+        <div class="body">
+            <div class="names">
+                <div class="name_player">JUGADOR</div>
+                <div class="name_computer">ORDENADOR</div>
+            </div>
+            <div class="contenedor_juego">
+                <div class="jugador">
+                    <div class="carton" id="carton_jugador">
+                        <div class="linea">
+                            <div class="seccion" id="seccion0" style="color: white;">01</div>
+                            <div class="seccion" id="seccion1" style="color: white;">10</div>
+                            <div class="seccion" id="seccion2" style="color: white;">20</div>
+                            <div class="seccion" id="seccion3" style="color: white;">30</div>
+                            <div class="seccion" id="seccion4" style="color: white;">40</div>
+                            <div class="seccion" id="seccion5" style="color: white;">50</div>
+                            <div class="seccion" id="seccion6" style="color: white;">60</div>
+                            <div class="seccion" id="seccion7" style="color: white;">70</div>
+                            <div class="seccion" id="seccion8" style="color: white;">80</div>
+                        </div>
+                        <div class="linea">
+                            <div class="seccion" id="seccion9" style="color: white;">05</div>
+                            <div class="seccion" id="seccion10" style="color: white;">15</div>
+                            <div class="seccion" id="seccion11" style="color: white;">25</div>
+                            <div class="seccion" id="seccion12" style="color: white;">35</div>
+                            <div class="seccion" id="seccion13" style="color: white;">45</div>
+                            <div class="seccion" id="seccion14" style="color: white;">55</div>
+                            <div class="seccion" id="seccion15" style="color: white;">65</div>
+                            <div class="seccion" id="seccion16" style="color: white;">75</div>
+                            <div class="seccion" id="seccion17" style="color: white;">85</div>
+                        </div>
+                        <div class="linea">
+                            <div class="seccion" id="seccion18" style="color: white;">09</div>
+                            <div class="seccion" id="seccion19" style="color: white;">19</div>
+                            <div class="seccion" id="seccion20" style="color: white;">29</div>
+                            <div class="seccion" id="seccion21" style="color: white;">39</div>
+                            <div class="seccion" id="seccion22" style="color: white;">49</div>
+                            <div class="seccion" id="seccion23" style="color: white;">59</div>
+                            <div class="seccion" id="seccion24" style="color: white;">69</div>
+                            <div class="seccion" id="seccion25" style="color: white;">79</div>
+                            <div class="seccion" id="seccion26" style="color: white;">89</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="espacio"></div>
+                <div class="ordenador"> 
+                    <div class="carton" id="carton_maquina">
+                        <div class="linea">
+                            <div class="seccion" id="seccionM0" style="color: white;">01</div>
+                            <div class="seccion" id="seccionM1" style="color: white;">10</div>
+                            <div class="seccion" id="seccionM2" style="color: white;">20</div>
+                            <div class="seccion" id="seccionM3" style="color: white;">30</div>
+                            <div class="seccion" id="seccionM4" style="color: white;">40</div>
+                            <div class="seccion" id="seccionM5" style="color: white;">50</div>
+                            <div class="seccion" id="seccionM6" style="color: white;">60</div>
+                            <div class="seccion" id="seccionM7" style="color: white;">70</div>
+                            <div class="seccion" id="seccionM8" style="color: white;">80</div>
+                        </div>
+                        <div class="linea">
+                            <div class="seccion" id="seccionM9" style="color: white;">05</div>
+                            <div class="seccion" id="seccionM10" style="color: white;">15</div>
+                            <div class="seccion" id="seccionM11" style="color: white;">25</div>
+                            <div class="seccion" id="seccionM12" style="color: white;">35</div>
+                            <div class="seccion" id="seccionM13" style="color: white;">45</div>
+                            <div class="seccion" id="seccionM14" style="color: white;">55</div>
+                            <div class="seccion" id="seccionM15" style="color: white;">65</div>
+                            <div class="seccion" id="seccionM16" style="color: white;">75</div>
+                            <div class="seccion" id="seccionM17" style="color: white;">85</div>
+                        </div>
+                        <div class="linea">
+                            <div class="seccion" id="seccionM18" style="color: white;">09</div>
+                            <div class="seccion" id="seccionM19" style="color: white;">19</div>
+                            <div class="seccion" id="seccionM20" style="color: white;">29</div>
+                            <div class="seccion" id="seccionM21" style="color: white;">39</div>
+                            <div class="seccion" id="seccionM22" style="color: white;">49</div>
+                            <div class="seccion" id="seccionM23" style="color: white;">59</div>
+                            <div class="seccion" id="seccionM24" style="color: white;">69</div>
+                            <div class="seccion" id="seccionM25" style="color: white;">79</div>
+                            <div class="seccion" id="seccionM26" style="color: white;">89</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="boton" onclick="cartonGenerator()">GENERAR CARTONES</button>
+            <button class="boton"onclick="GenerarBola()">NUEVA BOLA</button>
+            <button class="boton" >TEST</button>
+            <div class="bolaNumeros">
+                <div class="numeros" id="bola0"></div>
+            </div>
+        </div>
+        <div class="separador"></div>
+        <div class="footer">
+            <div class="credits">Proyecto realizado por Victor Longas Gordillo</div>
+        </div>
+    </div>
+    <script src="../js/javascript.js"></script>
+</body>
+</html>
